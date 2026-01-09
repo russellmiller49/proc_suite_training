@@ -19,7 +19,7 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Any
 
 import numpy as np
 import torch
@@ -28,6 +28,29 @@ from transformers import AutoConfig, AutoModel, AutoTokenizer
 
 if TYPE_CHECKING:
     import onnxruntime as ort
+
+
+def _load_label_names_for_model_dir(model_dir: Path) -> list[str]:
+    """Load the label head ordering that matches the saved classifier.
+
+    Preferred: `model_dir/label_fields.json` written by training scripts (active head only).
+    Fallbacks: `model_dir/registry_label_fields.json` or the global
+    `data/ml_training/registry_label_fields.json` (schema labels).
+    """
+    candidates = [
+        model_dir / "label_fields.json",
+        model_dir / "registry_label_fields.json",
+        Path("data/ml_training/registry_label_fields.json"),
+    ]
+    for p in candidates:
+        if p.exists():
+            data: Any = json.loads(p.read_text())
+            if isinstance(data, list) and all(isinstance(x, str) for x in data):
+                return data
+    raise FileNotFoundError(
+        "Could not find label field list. Expected one of: "
+        + ", ".join(str(p) for p in candidates)
+    )
 
 
 # ============================================================================
@@ -100,7 +123,7 @@ def export_to_onnx(
     model: BiomedBERTMultiLabel,
     output_path: Path,
     max_length: int = 512,
-    opset_version: int = 14,
+    opset_version: int = 18,
 ) -> None:
     """Export PyTorch model to ONNX format.
 
@@ -108,7 +131,7 @@ def export_to_onnx(
         model: Trained BiomedBERT model
         output_path: Path for output ONNX file
         max_length: Maximum sequence length
-        opset_version: ONNX opset version (14 for good RoBERTa/BERT compatibility)
+        opset_version: ONNX opset version (18+ recommended for current PyTorch exporter)
     """
     model.eval()
 
@@ -164,15 +187,30 @@ def quantize_model(
         onnx_path: Path to unquantized ONNX model
         output_path: Path for quantized output
     """
+    import onnx
     from onnxruntime.quantization import quantize_dynamic, QuantType
 
     print(f"Quantizing model: {onnx_path} -> {output_path}")
 
+    # ORT quantization runs ONNX shape inference internally. Some ONNX exports
+    # include `value_info` entries for initializers that can conflict with what
+    # shape inference derives (e.g., classifier weights with Gemm transposes).
+    #
+    # We strip any `value_info` whose name is an initializer to avoid
+    # shape-inference failures like: "(768) vs (31)".
+    model = onnx.load(str(onnx_path))
+    initializer_names = {t.name for t in model.graph.initializer}
+    kept = [vi for vi in model.graph.value_info if vi.name not in initializer_names]
+    # Replace in-place
+    del model.graph.value_info[:]
+    model.graph.value_info.extend(kept)
+
     quantize_dynamic(
-        model_input=str(onnx_path),
+        model_input=model,
         model_output=str(output_path),
         weight_type=QuantType.QUInt8,
-        optimize_model=True,
+        use_external_data_format=True,
+        extra_options={"DisableShapeInference": True},
     )
 
     # Print size comparison
@@ -360,9 +398,7 @@ def main():
     tokenizer_path = model_dir / "tokenizer"
 
     # Load label fields
-    label_fields_path = Path("data/ml_training/registry_label_fields.json")
-    with open(label_fields_path) as f:
-        label_names = json.load(f)
+    label_names = _load_label_names_for_model_dir(model_dir)
     num_labels = len(label_names)
 
     print(f"\n{'=' * 60}")
