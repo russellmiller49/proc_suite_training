@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+.cache/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Envs
+.env
+.venv/
+venv/
+venv_app/
+
+# Logs
+*.log
+
+# Large artifacts (models / checkpoints / exports)
+data/models/
+data/**/checkpoints/
+*.safetensors
+*.onnx
+*.pt
+*.bin
+*.npz
+*.tar.gz
+*.zip
+
+# Training data (often large / may contain sensitive content)
+data/ml_training/
+
+# Node / JS build artifacts
+node_modules/
+scripts/**/node_modules/
+
+# Vendor model bundles included in the repo tree (very large)
+modules/api/static/phi_redactor/vendor/
+

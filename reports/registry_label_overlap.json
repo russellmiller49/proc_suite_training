@@ -1,0 +1,2335 @@
+{
+  "inputs": [
+    "data/ml_training/registry_train.csv",
+    "data/ml_training/registry_val.csv",
+    "data/ml_training/registry_test.csv"
+  ],
+  "n_rows": 9563,
+  "labels": [
+    "diagnostic_bronchoscopy",
+    "bal",
+    "bronchial_wash",
+    "brushings",
+    "endobronchial_biopsy",
+    "tbna_conventional",
+    "linear_ebus",
+    "radial_ebus",
+    "navigational_bronchoscopy",
+    "transbronchial_biopsy",
+    "transbronchial_cryobiopsy",
+    "therapeutic_aspiration",
+    "foreign_body_removal",
+    "airway_dilation",
+    "airway_stent",
+    "thermal_ablation",
+    "tumor_debulking_non_thermal",
+    "cryotherapy",
+    "blvr",
+    "peripheral_ablation",
+    "bronchial_thermoplasty",
+    "whole_lung_lavage",
+    "rigid_bronchoscopy",
+    "thoracentesis",
+    "chest_tube",
+    "ipc",
+    "medical_thoracoscopy",
+    "pleurodesis",
+    "pleural_biopsy",
+    "fibrinolytic_therapy",
+    "percutaneous_tracheostomy",
+    "peg_insertion"
+  ],
+  "label_counts": {
+    "diagnostic_bronchoscopy": 7429,
+    "bal": 733,
+    "bronchial_wash": 111,
+    "brushings": 1553,
+    "endobronchial_biopsy": 411,
+    "tbna_conventional": 1419,
+    "linear_ebus": 2097,
+    "radial_ebus": 2484,
+    "navigational_bronchoscopy": 2450,
+    "transbronchial_biopsy": 2522,
+    "transbronchial_cryobiopsy": 486,
+    "therapeutic_aspiration": 453,
+    "foreign_body_removal": 231,
+    "airway_dilation": 456,
+    "airway_stent": 725,
+    "thermal_ablation": 796,
+    "tumor_debulking_non_thermal": 405,
+    "cryotherapy": 235,
+    "blvr": 401,
+    "peripheral_ablation": 503,
+    "bronchial_thermoplasty": 161,
+    "whole_lung_lavage": 101,
+    "rigid_bronchoscopy": 1078,
+    "thoracentesis": 254,
+    "chest_tube": 417,
+    "ipc": 336,
+    "medical_thoracoscopy": 738,
+    "pleurodesis": 478,
+    "pleural_biopsy": 0,
+    "fibrinolytic_therapy": 129,
+    "percutaneous_tracheostomy": 125,
+    "peg_insertion": 96
+  },
+  "top_pairs": [
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "transbronchial_biopsy",
+      "co_count": 2522,
+      "count_a": 7429,
+      "count_b": 2522,
+      "jaccard": 0.3380714560122935,
+      "p_b_given_a": 0.3380714560122935,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "radial_ebus",
+      "co_count": 2484,
+      "count_a": 7429,
+      "count_b": 2484,
+      "jaccard": 0.3340376488666923,
+      "p_b_given_a": 0.3340376488666923,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "navigational_bronchoscopy",
+      "co_count": 2450,
+      "count_a": 7429,
+      "count_b": 2450,
+      "jaccard": 0.32942758355743373,
+      "p_b_given_a": 0.32942758355743373,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "radial_ebus",
+      "b": "navigational_bronchoscopy",
+      "co_count": 2179,
+      "count_a": 2484,
+      "count_b": 2450,
+      "jaccard": 0.7980218636127017,
+      "p_b_given_a": 0.8815411155836688,
+      "p_a_given_b": 0.8938775510204081
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "linear_ebus",
+      "co_count": 2097,
+      "count_a": 7429,
+      "count_b": 2097,
+      "jaccard": 0.28275067230119094,
+      "p_b_given_a": 0.28275067230119094,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "radial_ebus",
+      "b": "transbronchial_biopsy",
+      "co_count": 1873,
+      "count_a": 2484,
+      "count_b": 2522,
+      "jaccard": 0.602840128263857,
+      "p_b_given_a": 0.7567567567567568,
+      "p_a_given_b": 0.7477272727272727
+    },
+    {
+      "a": "navigational_bronchoscopy",
+      "b": "transbronchial_biopsy",
+      "co_count": 1722,
+      "count_a": 2450,
+      "count_b": 2522,
+      "jaccard": 0.5369305616983635,
+      "p_b_given_a": 0.707871720116618,
+      "p_a_given_b": 0.6897727272727273
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "brushings",
+      "co_count": 1553,
+      "count_a": 7429,
+      "count_b": 1553,
+      "jaccard": 0.2086054552439493,
+      "p_b_given_a": 0.2086054552439493,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "tbna_conventional",
+      "co_count": 1419,
+      "count_a": 7429,
+      "count_b": 1419,
+      "jaccard": 0.19054936611601997,
+      "p_b_given_a": 0.19054936611601997,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "brushings",
+      "b": "radial_ebus",
+      "co_count": 1415,
+      "count_a": 1553,
+      "count_b": 2484,
+      "jaccard": 0.5386710239651417,
+      "p_b_given_a": 0.9106813996316758,
+      "p_a_given_b": 0.5687176538240368
+    },
+    {
+      "a": "brushings",
+      "b": "navigational_bronchoscopy",
+      "co_count": 1337,
+      "count_a": 1553,
+      "count_b": 2450,
+      "jaccard": 0.5051047823750672,
+      "p_b_given_a": 0.8655616942909761,
+      "p_a_given_b": 0.5481049562682215
+    },
+    {
+      "a": "brushings",
+      "b": "transbronchial_biopsy",
+      "co_count": 1260,
+      "count_a": 1553,
+      "count_b": 2522,
+      "jaccard": 0.45873910814966684,
+      "p_b_given_a": 0.8241252302025782,
+      "p_a_given_b": 0.5085227272727273
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "rigid_bronchoscopy",
+      "co_count": 1056,
+      "count_a": 7429,
+      "count_b": 1078,
+      "jaccard": 0.14173529975100554,
+      "p_b_given_a": 0.14214368036880523,
+      "p_a_given_b": 0.9801324503311258
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "radial_ebus",
+      "co_count": 926,
+      "count_a": 1419,
+      "count_b": 2484,
+      "jaccard": 0.30420248328557786,
+      "p_b_given_a": 0.6421370967741935,
+      "p_a_given_b": 0.3663024726854514
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "navigational_bronchoscopy",
+      "co_count": 878,
+      "count_a": 1419,
+      "count_b": 2450,
+      "jaccard": 0.2927411652340019,
+      "p_b_given_a": 0.6179435483870968,
+      "p_a_given_b": 0.3574344023323615
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "transbronchial_biopsy",
+      "co_count": 813,
+      "count_a": 1419,
+      "count_b": 2522,
+      "jaccard": 0.2594965675057208,
+      "p_b_given_a": 0.5715725806451613,
+      "p_a_given_b": 0.3221590909090909
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "bal",
+      "co_count": 733,
+      "count_a": 7429,
+      "count_b": 733,
+      "jaccard": 0.09854014598540146,
+      "p_b_given_a": 0.09854014598540146,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "brushings",
+      "b": "tbna_conventional",
+      "co_count": 635,
+      "count_a": 1553,
+      "count_b": 1419,
+      "jaccard": 0.2725045927740355,
+      "p_b_given_a": 0.4097605893186004,
+      "p_a_given_b": 0.4485887096774194
+    },
+    {
+      "a": "linear_ebus",
+      "b": "transbronchial_biopsy",
+      "co_count": 619,
+      "count_a": 2097,
+      "count_b": 2522,
+      "jaccard": 0.16008614501076812,
+      "p_b_given_a": 0.3029891304347826,
+      "p_a_given_b": 0.2534090909090909
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "airway_stent",
+      "co_count": 613,
+      "count_a": 7429,
+      "count_b": 725,
+      "jaccard": 0.08043149129447388,
+      "p_b_given_a": 0.08163657318478679,
+      "p_a_given_b": 0.8449304174950298
+    },
+    {
+      "a": "linear_ebus",
+      "b": "radial_ebus",
+      "co_count": 605,
+      "count_a": 2097,
+      "count_b": 2484,
+      "jaccard": 0.1537908731584621,
+      "p_b_given_a": 0.2907608695652174,
+      "p_a_given_b": 0.24611845888441633
+    },
+    {
+      "a": "linear_ebus",
+      "b": "navigational_bronchoscopy",
+      "co_count": 557,
+      "count_a": 2097,
+      "count_b": 2450,
+      "jaccard": 0.14188462916517378,
+      "p_b_given_a": 0.26902173913043476,
+      "p_a_given_b": 0.23090379008746356
+    },
+    {
+      "a": "brushings",
+      "b": "linear_ebus",
+      "co_count": 543,
+      "count_a": 1553,
+      "count_b": 2097,
+      "jaccard": 0.1766329346826127,
+      "p_b_given_a": 0.35359116022099446,
+      "p_a_given_b": 0.2608695652173913
+    },
+    {
+      "a": "bal",
+      "b": "transbronchial_biopsy",
+      "co_count": 522,
+      "count_a": 733,
+      "count_b": 2522,
+      "jaccard": 0.19883966244725737,
+      "p_b_given_a": 0.7348927875243665,
+      "p_a_given_b": 0.21420454545454545
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "thermal_ablation",
+      "co_count": 511,
+      "count_a": 7429,
+      "count_b": 796,
+      "jaccard": 0.06486786176307521,
+      "p_b_given_a": 0.06742220514790626,
+      "p_a_given_b": 0.6312949640287769
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "peripheral_ablation",
+      "co_count": 503,
+      "count_a": 7429,
+      "count_b": 503,
+      "jaccard": 0.06703803303880139,
+      "p_b_given_a": 0.06703803303880139,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "transbronchial_cryobiopsy",
+      "co_count": 486,
+      "count_a": 7429,
+      "count_b": 486,
+      "jaccard": 0.06550134460238187,
+      "p_b_given_a": 0.06550134460238187,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "transbronchial_cryobiopsy",
+      "co_count": 486,
+      "count_a": 2522,
+      "count_b": 486,
+      "jaccard": 0.19375,
+      "p_b_given_a": 0.19375,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "bal",
+      "b": "radial_ebus",
+      "co_count": 465,
+      "count_a": 733,
+      "count_b": 2484,
+      "jaccard": 0.17597911227154048,
+      "p_b_given_a": 0.6569200779727096,
+      "p_a_given_b": 0.19378953421506612
+    },
+    {
+      "a": "bal",
+      "b": "navigational_bronchoscopy",
+      "co_count": 435,
+      "count_a": 733,
+      "count_b": 2450,
+      "jaccard": 0.16588173731030875,
+      "p_b_given_a": 0.6179337231968811,
+      "p_a_given_b": 0.18483965014577258
+    },
+    {
+      "a": "bal",
+      "b": "brushings",
+      "co_count": 427,
+      "count_a": 733,
+      "count_b": 1553,
+      "jaccard": 0.24145962732919254,
+      "p_b_given_a": 0.6062378167641326,
+      "p_a_given_b": 0.2863720073664825
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "endobronchial_biopsy",
+      "co_count": 411,
+      "count_a": 7429,
+      "count_b": 411,
+      "jaccard": 0.0539761813292355,
+      "p_b_given_a": 0.0539761813292355,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "tumor_debulking_non_thermal",
+      "b": "rigid_bronchoscopy",
+      "co_count": 405,
+      "count_a": 405,
+      "count_b": 1078,
+      "jaccard": 0.37350993377483444,
+      "p_b_given_a": 1.0,
+      "p_a_given_b": 0.37350993377483444
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "tumor_debulking_non_thermal",
+      "co_count": 402,
+      "count_a": 7429,
+      "count_b": 405,
+      "jaccard": 0.05416826738378794,
+      "p_b_given_a": 0.05416826738378794,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "linear_ebus",
+      "co_count": 401,
+      "count_a": 1419,
+      "count_b": 2097,
+      "jaccard": 0.13027522935779817,
+      "p_b_given_a": 0.2862903225806452,
+      "p_a_given_b": 0.19293478260869565
+    },
+    {
+      "a": "airway_stent",
+      "b": "rigid_bronchoscopy",
+      "co_count": 400,
+      "count_a": 725,
+      "count_b": 1078,
+      "jaccard": 0.2655935613682093,
+      "p_b_given_a": 0.5248508946322068,
+      "p_a_given_b": 0.34966887417218545
+    },
+    {
+      "a": "radial_ebus",
+      "b": "transbronchial_cryobiopsy",
+      "co_count": 396,
+      "count_a": 2484,
+      "count_b": 486,
+      "jaccard": 0.15491393670183232,
+      "p_b_given_a": 0.1604370327774583,
+      "p_a_given_b": 0.8181818181818182
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "therapeutic_aspiration",
+      "co_count": 395,
+      "count_a": 7429,
+      "count_b": 453,
+      "jaccard": 0.05242089210827297,
+      "p_b_given_a": 0.05282366500192086,
+      "p_a_given_b": 0.873015873015873
+    },
+    {
+      "a": "bal",
+      "b": "linear_ebus",
+      "co_count": 386,
+      "count_a": 733,
+      "count_b": 2097,
+      "jaccard": 0.16217798594847777,
+      "p_b_given_a": 0.5399610136452242,
+      "p_a_given_b": 0.18817934782608695
+    },
+    {
+      "a": "navigational_bronchoscopy",
+      "b": "transbronchial_cryobiopsy",
+      "co_count": 386,
+      "count_a": 2450,
+      "count_b": 486,
+      "jaccard": 0.1537598204264871,
+      "p_b_given_a": 0.1597667638483965,
+      "p_a_given_b": 0.8035190615835777
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "blvr",
+      "co_count": 337,
+      "count_a": 7429,
+      "count_b": 401,
+      "jaccard": 0.045142857142857144,
+      "p_b_given_a": 0.04552439492892816,
+      "p_a_given_b": 0.8434163701067615
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "airway_dilation",
+      "co_count": 323,
+      "count_a": 7429,
+      "count_b": 456,
+      "jaccard": 0.043026986223815816,
+      "p_b_given_a": 0.043795620437956206,
+      "p_a_given_b": 0.7102803738317757
+    },
+    {
+      "a": "medical_thoracoscopy",
+      "b": "pleurodesis",
+      "co_count": 320,
+      "count_a": 738,
+      "count_b": 478,
+      "jaccard": 0.35668789808917195,
+      "p_b_given_a": 0.4332688588007737,
+      "p_a_given_b": 0.6686567164179105
+    },
+    {
+      "a": "thermal_ablation",
+      "b": "rigid_bronchoscopy",
+      "co_count": 297,
+      "count_a": 796,
+      "count_b": 1078,
+      "jaccard": 0.18642533936651584,
+      "p_b_given_a": 0.37050359712230213,
+      "p_a_given_b": 0.2728476821192053
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "cryotherapy",
+      "co_count": 235,
+      "count_a": 7429,
+      "count_b": 235,
+      "jaccard": 0.031886285055704955,
+      "p_b_given_a": 0.031886285055704955,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "navigational_bronchoscopy",
+      "b": "peripheral_ablation",
+      "co_count": 223,
+      "count_a": 2450,
+      "count_b": 503,
+      "jaccard": 0.08460325801366264,
+      "p_b_given_a": 0.09387755102040816,
+      "p_a_given_b": 0.46131805157593125
+    },
+    {
+      "a": "radial_ebus",
+      "b": "peripheral_ablation",
+      "co_count": 220,
+      "count_a": 2484,
+      "count_b": 503,
+      "jaccard": 0.08242612752721618,
+      "p_b_given_a": 0.09143185738930419,
+      "p_a_given_b": 0.45558739255014324
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "medical_thoracoscopy",
+      "co_count": 220,
+      "count_a": 7429,
+      "count_b": 738,
+      "jaccard": 0.02765307954749506,
+      "p_b_given_a": 0.029581252401075682,
+      "p_a_given_b": 0.2978723404255319
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "medical_thoracoscopy",
+      "co_count": 220,
+      "count_a": 2522,
+      "count_b": 738,
+      "jaccard": 0.07253886010362694,
+      "p_b_given_a": 0.0875,
+      "p_a_given_b": 0.2978723404255319
+    },
+    {
+      "a": "brushings",
+      "b": "transbronchial_cryobiopsy",
+      "co_count": 200,
+      "count_a": 1553,
+      "count_b": 486,
+      "jaccard": 0.11658841940532082,
+      "p_b_given_a": 0.13720073664825047,
+      "p_a_given_b": 0.436950146627566
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "foreign_body_removal",
+      "co_count": 194,
+      "count_a": 7429,
+      "count_b": 231,
+      "jaccard": 0.026185015290519878,
+      "p_b_given_a": 0.02631578947368421,
+      "p_a_given_b": 0.8404907975460123
+    },
+    {
+      "a": "thermal_ablation",
+      "b": "tumor_debulking_non_thermal",
+      "co_count": 189,
+      "count_a": 796,
+      "count_b": 405,
+      "jaccard": 0.18028169014084508,
+      "p_b_given_a": 0.2302158273381295,
+      "p_a_given_b": 0.45390070921985815
+    },
+    {
+      "a": "therapeutic_aspiration",
+      "b": "rigid_bronchoscopy",
+      "co_count": 181,
+      "count_a": 453,
+      "count_b": 1078,
+      "jaccard": 0.12394957983193278,
+      "p_b_given_a": 0.3746031746031746,
+      "p_a_given_b": 0.1562913907284768
+    },
+    {
+      "a": "airway_stent",
+      "b": "thermal_ablation",
+      "co_count": 179,
+      "count_a": 725,
+      "count_b": 796,
+      "jaccard": 0.13141025641025642,
+      "p_b_given_a": 0.24453280318091453,
+      "p_a_given_b": 0.22122302158273383
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "pleurodesis",
+      "co_count": 171,
+      "count_a": 7429,
+      "count_b": 478,
+      "jaccard": 0.02175917388899133,
+      "p_b_given_a": 0.02266615443718786,
+      "p_a_given_b": 0.3522388059701492
+    },
+    {
+      "a": "cryotherapy",
+      "b": "rigid_bronchoscopy",
+      "co_count": 170,
+      "count_a": 235,
+      "count_b": 1078,
+      "jaccard": 0.15558343789209536,
+      "p_b_given_a": 0.7469879518072289,
+      "p_a_given_b": 0.16423841059602648
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "pleurodesis",
+      "co_count": 170,
+      "count_a": 2522,
+      "count_b": 478,
+      "jaccard": 0.05915065722952477,
+      "p_b_given_a": 0.06647727272727273,
+      "p_a_given_b": 0.3492537313432836
+    },
+    {
+      "a": "therapeutic_aspiration",
+      "b": "airway_stent",
+      "co_count": 169,
+      "count_a": 453,
+      "count_b": 725,
+      "jaccard": 0.15211267605633802,
+      "p_b_given_a": 0.34285714285714286,
+      "p_a_given_b": 0.2147117296222664
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "bronchial_thermoplasty",
+      "co_count": 161,
+      "count_a": 7429,
+      "count_b": 161,
+      "jaccard": 0.021705724164425663,
+      "p_b_given_a": 0.021705724164425663,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "navigational_bronchoscopy",
+      "b": "thermal_ablation",
+      "co_count": 150,
+      "count_a": 2450,
+      "count_b": 796,
+      "jaccard": 0.044137931034482755,
+      "p_b_given_a": 0.05597667638483965,
+      "p_a_given_b": 0.17266187050359713
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "linear_ebus",
+      "co_count": 144,
+      "count_a": 411,
+      "count_b": 2097,
+      "jaccard": 0.05793602896801448,
+      "p_b_given_a": 0.3416370106761566,
+      "p_a_given_b": 0.06521739130434782
+    },
+    {
+      "a": "bal",
+      "b": "tbna_conventional",
+      "co_count": 136,
+      "count_a": 733,
+      "count_b": 1419,
+      "jaccard": 0.0711743772241993,
+      "p_b_given_a": 0.1949317738791423,
+      "p_a_given_b": 0.10080645161290322
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "chest_tube",
+      "co_count": 127,
+      "count_a": 7429,
+      "count_b": 417,
+      "jaccard": 0.017209474463360474,
+      "p_b_given_a": 0.017864003073376874,
+      "p_a_given_b": 0.31958762886597936
+    },
+    {
+      "a": "linear_ebus",
+      "b": "therapeutic_aspiration",
+      "co_count": 121,
+      "count_a": 2097,
+      "count_b": 453,
+      "jaccard": 0.04932472108044627,
+      "p_b_given_a": 0.057065217391304345,
+      "p_a_given_b": 0.26666666666666666
+    },
+    {
+      "a": "bal",
+      "b": "therapeutic_aspiration",
+      "co_count": 113,
+      "count_a": 733,
+      "count_b": 453,
+      "jaccard": 0.11140939597315436,
+      "p_b_given_a": 0.1617933723196881,
+      "p_a_given_b": 0.2634920634920635
+    },
+    {
+      "a": "therapeutic_aspiration",
+      "b": "thermal_ablation",
+      "co_count": 112,
+      "count_a": 453,
+      "count_b": 796,
+      "jaccard": 0.09836065573770492,
+      "p_b_given_a": 0.24761904761904763,
+      "p_a_given_b": 0.14028776978417265
+    },
+    {
+      "a": "airway_dilation",
+      "b": "rigid_bronchoscopy",
+      "co_count": 109,
+      "count_a": 456,
+      "count_b": 1078,
+      "jaccard": 0.0814070351758794,
+      "p_b_given_a": 0.2523364485981308,
+      "p_a_given_b": 0.10728476821192053
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "bronchial_wash",
+      "co_count": 109,
+      "count_a": 7429,
+      "count_b": 111,
+      "jaccard": 0.014403687343960053,
+      "p_b_given_a": 0.014406454091432963,
+      "p_a_given_b": 0.9868421052631579
+    },
+    {
+      "a": "airway_dilation",
+      "b": "thermal_ablation",
+      "co_count": 105,
+      "count_a": 456,
+      "count_b": 796,
+      "jaccard": 0.09079601990049752,
+      "p_b_given_a": 0.22741433021806853,
+      "p_a_given_b": 0.13129496402877697
+    },
+    {
+      "a": "thermal_ablation",
+      "b": "cryotherapy",
+      "co_count": 102,
+      "count_a": 796,
+      "count_b": 235,
+      "jaccard": 0.11764705882352941,
+      "p_b_given_a": 0.1366906474820144,
+      "p_a_given_b": 0.4578313253012048
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "peripheral_ablation",
+      "co_count": 102,
+      "count_a": 2522,
+      "count_b": 503,
+      "jaccard": 0.03483807654563297,
+      "p_b_given_a": 0.040340909090909094,
+      "p_a_given_b": 0.2034383954154728
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "whole_lung_lavage",
+      "co_count": 101,
+      "count_a": 7429,
+      "count_b": 101,
+      "jaccard": 0.013638109873223205,
+      "p_b_given_a": 0.013638109873223205,
+      "p_a_given_b": 1.0
+    },
+    {
+      "a": "bal",
+      "b": "endobronchial_biopsy",
+      "co_count": 97,
+      "count_a": 733,
+      "count_b": 411,
+      "jaccard": 0.0921595598349381,
+      "p_b_given_a": 0.13060428849902533,
+      "p_a_given_b": 0.23843416370106763
+    },
+    {
+      "a": "tumor_debulking_non_thermal",
+      "b": "cryotherapy",
+      "co_count": 96,
+      "count_a": 405,
+      "count_b": 235,
+      "jaccard": 0.20107238605898123,
+      "p_b_given_a": 0.26595744680851063,
+      "p_a_given_b": 0.45180722891566266
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "thermal_ablation",
+      "co_count": 94,
+      "count_a": 411,
+      "count_b": 796,
+      "jaccard": 0.08279430789133248,
+      "p_b_given_a": 0.2277580071174377,
+      "p_a_given_b": 0.11510791366906475
+    },
+    {
+      "a": "therapeutic_aspiration",
+      "b": "tumor_debulking_non_thermal",
+      "co_count": 90,
+      "count_a": 453,
+      "count_b": 405,
+      "jaccard": 0.11797752808988764,
+      "p_b_given_a": 0.2,
+      "p_a_given_b": 0.22340425531914893
+    },
+    {
+      "a": "therapeutic_aspiration",
+      "b": "cryotherapy",
+      "co_count": 89,
+      "count_a": 453,
+      "count_b": 235,
+      "jaccard": 0.15347721822541965,
+      "p_b_given_a": 0.20317460317460317,
+      "p_a_given_b": 0.3855421686746988
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "therapeutic_aspiration",
+      "co_count": 89,
+      "count_a": 411,
+      "count_b": 453,
+      "jaccard": 0.10780669144981413,
+      "p_b_given_a": 0.20640569395017794,
+      "p_a_given_b": 0.18412698412698414
+    },
+    {
+      "a": "airway_dilation",
+      "b": "airway_stent",
+      "co_count": 84,
+      "count_a": 456,
+      "count_b": 725,
+      "jaccard": 0.07712418300653595,
+      "p_b_given_a": 0.1838006230529595,
+      "p_a_given_b": 0.1172962226640159
+    },
+    {
+      "a": "airway_stent",
+      "b": "tumor_debulking_non_thermal",
+      "co_count": 82,
+      "count_a": 725,
+      "count_b": 405,
+      "jaccard": 0.06512890094979647,
+      "p_b_given_a": 0.09542743538767395,
+      "p_a_given_b": 0.1702127659574468
+    },
+    {
+      "a": "thoracentesis",
+      "b": "chest_tube",
+      "co_count": 79,
+      "count_a": 254,
+      "count_b": 417,
+      "jaccard": 0.13285024154589373,
+      "p_b_given_a": 0.3089887640449438,
+      "p_a_given_b": 0.18900343642611683
+    },
+    {
+      "a": "radial_ebus",
+      "b": "therapeutic_aspiration",
+      "co_count": 77,
+      "count_a": 2484,
+      "count_b": 453,
+      "jaccard": 0.02905811623246493,
+      "p_b_given_a": 0.03335250143760782,
+      "p_a_given_b": 0.18412698412698414
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "transbronchial_cryobiopsy",
+      "co_count": 75,
+      "count_a": 1419,
+      "count_b": 486,
+      "jaccard": 0.04549019607843137,
+      "p_b_given_a": 0.05846774193548387,
+      "p_a_given_b": 0.17008797653958943
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "therapeutic_aspiration",
+      "co_count": 75,
+      "count_a": 2522,
+      "count_b": 453,
+      "jaccard": 0.02875557759048091,
+      "p_b_given_a": 0.03295454545454545,
+      "p_a_given_b": 0.18412698412698414
+    },
+    {
+      "a": "airway_stent",
+      "b": "cryotherapy",
+      "co_count": 73,
+      "count_a": 725,
+      "count_b": 235,
+      "jaccard": 0.07903225806451612,
+      "p_b_given_a": 0.09741550695825049,
+      "p_a_given_b": 0.29518072289156627
+    },
+    {
+      "a": "foreign_body_removal",
+      "b": "rigid_bronchoscopy",
+      "co_count": 73,
+      "count_a": 231,
+      "count_b": 1078,
+      "jaccard": 0.052752293577981654,
+      "p_b_given_a": 0.2822085889570552,
+      "p_a_given_b": 0.060927152317880796
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "rigid_bronchoscopy",
+      "co_count": 71,
+      "count_a": 411,
+      "count_b": 1078,
+      "jaccard": 0.045408678102926335,
+      "p_b_given_a": 0.1601423487544484,
+      "p_a_given_b": 0.059602649006622516
+    },
+    {
+      "a": "ipc",
+      "b": "pleurodesis",
+      "co_count": 70,
+      "count_a": 336,
+      "count_b": 478,
+      "jaccard": 0.09404990403071017,
+      "p_b_given_a": 0.20851063829787234,
+      "p_a_given_b": 0.14626865671641792
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "transbronchial_biopsy",
+      "co_count": 67,
+      "count_a": 411,
+      "count_b": 2522,
+      "jaccard": 0.02357071213640923,
+      "p_b_given_a": 0.16725978647686832,
+      "p_a_given_b": 0.026704545454545453
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "radial_ebus",
+      "co_count": 66,
+      "count_a": 411,
+      "count_b": 2484,
+      "jaccard": 0.02330293819655522,
+      "p_b_given_a": 0.16370106761565836,
+      "p_a_given_b": 0.02645198389879241
+    },
+    {
+      "a": "transbronchial_cryobiopsy",
+      "b": "peripheral_ablation",
+      "co_count": 61,
+      "count_a": 486,
+      "count_b": 503,
+      "jaccard": 0.06976744186046512,
+      "p_b_given_a": 0.13196480938416422,
+      "p_a_given_b": 0.12893982808022922
+    },
+    {
+      "a": "therapeutic_aspiration",
+      "b": "airway_dilation",
+      "co_count": 61,
+      "count_a": 453,
+      "count_b": 456,
+      "jaccard": 0.06354515050167224,
+      "p_b_given_a": 0.12063492063492064,
+      "p_a_given_b": 0.11838006230529595
+    },
+    {
+      "a": "navigational_bronchoscopy",
+      "b": "therapeutic_aspiration",
+      "co_count": 58,
+      "count_a": 2450,
+      "count_b": 453,
+      "jaccard": 0.023185483870967742,
+      "p_b_given_a": 0.026822157434402333,
+      "p_a_given_b": 0.14603174603174604
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "therapeutic_aspiration",
+      "co_count": 58,
+      "count_a": 1419,
+      "count_b": 453,
+      "jaccard": 0.03565768621236133,
+      "p_b_given_a": 0.04536290322580645,
+      "p_a_given_b": 0.14285714285714285
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "tumor_debulking_non_thermal",
+      "co_count": 57,
+      "count_a": 411,
+      "count_b": 405,
+      "jaccard": 0.0683111954459203,
+      "p_b_given_a": 0.12811387900355872,
+      "p_a_given_b": 0.1276595744680851
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "chest_tube",
+      "co_count": 56,
+      "count_a": 2522,
+      "count_b": 417,
+      "jaccard": 0.023453093812375248,
+      "p_b_given_a": 0.026704545454545453,
+      "p_a_given_b": 0.16151202749140894
+    },
+    {
+      "a": "radial_ebus",
+      "b": "chest_tube",
+      "co_count": 56,
+      "count_a": 2484,
+      "count_b": 417,
+      "jaccard": 0.023185483870967742,
+      "p_b_given_a": 0.02645198389879241,
+      "p_a_given_b": 0.15807560137457044
+    },
+    {
+      "a": "foreign_body_removal",
+      "b": "airway_stent",
+      "co_count": 55,
+      "count_a": 231,
+      "count_b": 725,
+      "jaccard": 0.050473186119873815,
+      "p_b_given_a": 0.19631901840490798,
+      "p_a_given_b": 0.0636182902584493
+    },
+    {
+      "a": "airway_dilation",
+      "b": "tumor_debulking_non_thermal",
+      "co_count": 52,
+      "count_a": 456,
+      "count_b": 405,
+      "jaccard": 0.06537102473498234,
+      "p_b_given_a": 0.11526479750778816,
+      "p_a_given_b": 0.13120567375886524
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "airway_stent",
+      "co_count": 50,
+      "count_a": 411,
+      "count_b": 725,
+      "jaccard": 0.0425531914893617,
+      "p_b_given_a": 0.11387900355871886,
+      "p_a_given_b": 0.0636182902584493
+    },
+    {
+      "a": "brushings",
+      "b": "endobronchial_biopsy",
+      "co_count": 49,
+      "count_a": 1553,
+      "count_b": 411,
+      "jaccard": 0.024737631184407798,
+      "p_b_given_a": 0.03038674033149171,
+      "p_a_given_b": 0.11743772241992882
+    },
+    {
+      "a": "bal",
+      "b": "rigid_bronchoscopy",
+      "co_count": 49,
+      "count_a": 733,
+      "count_b": 1078,
+      "jaccard": 0.025060630557801132,
+      "p_b_given_a": 0.06042884990253411,
+      "p_a_given_b": 0.04105960264900662
+    },
+    {
+      "a": "linear_ebus",
+      "b": "transbronchial_cryobiopsy",
+      "co_count": 48,
+      "count_a": 2097,
+      "count_b": 486,
+      "jaccard": 0.020833333333333332,
+      "p_b_given_a": 0.025135869565217392,
+      "p_a_given_b": 0.10850439882697947
+    },
+    {
+      "a": "linear_ebus",
+      "b": "thermal_ablation",
+      "co_count": 48,
+      "count_a": 2097,
+      "count_b": 796,
+      "jaccard": 0.017561465127947817,
+      "p_b_given_a": 0.02377717391304348,
+      "p_a_given_b": 0.06294964028776978
+    },
+    {
+      "a": "navigational_bronchoscopy",
+      "b": "chest_tube",
+      "co_count": 46,
+      "count_a": 2450,
+      "count_b": 417,
+      "jaccard": 0.018791264601320468,
+      "p_b_given_a": 0.021574344023323616,
+      "p_a_given_b": 0.12714776632302405
+    },
+    {
+      "a": "peripheral_ablation",
+      "b": "chest_tube",
+      "co_count": 46,
+      "count_a": 503,
+      "count_b": 417,
+      "jaccard": 0.05785123966942149,
+      "p_b_given_a": 0.10028653295128939,
+      "p_a_given_b": 0.12027491408934708
+    },
+    {
+      "a": "percutaneous_tracheostomy",
+      "b": "peg_insertion",
+      "co_count": 46,
+      "count_a": 125,
+      "count_b": 96,
+      "jaccard": 0.27049180327868855,
+      "p_b_given_a": 0.3793103448275862,
+      "p_a_given_b": 0.4852941176470588
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "peripheral_ablation",
+      "co_count": 45,
+      "count_a": 1419,
+      "count_b": 503,
+      "jaccard": 0.02522935779816514,
+      "p_b_given_a": 0.03326612903225806,
+      "p_a_given_b": 0.09455587392550144
+    },
+    {
+      "a": "airway_dilation",
+      "b": "cryotherapy",
+      "co_count": 43,
+      "count_a": 456,
+      "count_b": 235,
+      "jaccard": 0.07032967032967033,
+      "p_b_given_a": 0.09968847352024922,
+      "p_a_given_b": 0.1927710843373494
+    },
+    {
+      "a": "bal",
+      "b": "airway_dilation",
+      "co_count": 41,
+      "count_a": 733,
+      "count_b": 456,
+      "jaccard": 0.03345724907063197,
+      "p_b_given_a": 0.05263157894736842,
+      "p_a_given_b": 0.08411214953271028
+    },
+    {
+      "a": "thermal_ablation",
+      "b": "chest_tube",
+      "co_count": 40,
+      "count_a": 796,
+      "count_b": 417,
+      "jaccard": 0.03418803418803419,
+      "p_b_given_a": 0.050359712230215826,
+      "p_a_given_b": 0.09621993127147767
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "blvr",
+      "co_count": 40,
+      "count_a": 2522,
+      "count_b": 401,
+      "jaccard": 0.013406156901688183,
+      "p_b_given_a": 0.01534090909090909,
+      "p_a_given_b": 0.09608540925266904
+    },
+    {
+      "a": "brushings",
+      "b": "therapeutic_aspiration",
+      "co_count": 39,
+      "count_a": 1553,
+      "count_b": 453,
+      "jaccard": 0.02487198244330651,
+      "p_b_given_a": 0.03130755064456722,
+      "p_a_given_b": 0.10793650793650794
+    },
+    {
+      "a": "ipc",
+      "b": "medical_thoracoscopy",
+      "co_count": 39,
+      "count_a": 336,
+      "count_b": 738,
+      "jaccard": 0.037241379310344824,
+      "p_b_given_a": 0.1148936170212766,
+      "p_a_given_b": 0.05222437137330754
+    },
+    {
+      "a": "bal",
+      "b": "thermal_ablation",
+      "co_count": 39,
+      "count_a": 733,
+      "count_b": 796,
+      "jaccard": 0.023946360153256706,
+      "p_b_given_a": 0.04873294346978557,
+      "p_a_given_b": 0.044964028776978415
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "tbna_conventional",
+      "co_count": 38,
+      "count_a": 411,
+      "count_b": 1419,
+      "jaccard": 0.02248995983935743,
+      "p_b_given_a": 0.099644128113879,
+      "p_a_given_b": 0.028225806451612902
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "airway_stent",
+      "co_count": 38,
+      "count_a": 2522,
+      "count_b": 725,
+      "jaccard": 0.012527964205816556,
+      "p_b_given_a": 0.015909090909090907,
+      "p_a_given_b": 0.055666003976143144
+    },
+    {
+      "a": "brushings",
+      "b": "chest_tube",
+      "co_count": 36,
+      "count_a": 1553,
+      "count_b": 417,
+      "jaccard": 0.022271714922048998,
+      "p_b_given_a": 0.027624309392265192,
+      "p_a_given_b": 0.10309278350515463
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "airway_dilation",
+      "co_count": 35,
+      "count_a": 411,
+      "count_b": 456,
+      "jaccard": 0.03614457831325301,
+      "p_b_given_a": 0.07473309608540925,
+      "p_a_given_b": 0.06542056074766354
+    },
+    {
+      "a": "bal",
+      "b": "airway_stent",
+      "co_count": 34,
+      "count_a": 733,
+      "count_b": 725,
+      "jaccard": 0.020080321285140562,
+      "p_b_given_a": 0.03898635477582846,
+      "p_a_given_b": 0.039761431411530816
+    },
+    {
+      "a": "linear_ebus",
+      "b": "airway_dilation",
+      "co_count": 33,
+      "count_a": 2097,
+      "count_b": 456,
+      "jaccard": 0.012994350282485875,
+      "p_b_given_a": 0.015625,
+      "p_a_given_b": 0.07165109034267912
+    },
+    {
+      "a": "foreign_body_removal",
+      "b": "thermal_ablation",
+      "co_count": 32,
+      "count_a": 231,
+      "count_b": 796,
+      "jaccard": 0.027142857142857142,
+      "p_b_given_a": 0.1165644171779141,
+      "p_a_given_b": 0.0341726618705036
+    },
+    {
+      "a": "bal",
+      "b": "transbronchial_cryobiopsy",
+      "co_count": 30,
+      "count_a": 733,
+      "count_b": 486,
+      "jaccard": 0.02891566265060241,
+      "p_b_given_a": 0.04678362573099415,
+      "p_a_given_b": 0.07038123167155426
+    },
+    {
+      "a": "bronchial_wash",
+      "b": "endobronchial_biopsy",
+      "co_count": 30,
+      "count_a": 111,
+      "count_b": 411,
+      "jaccard": 0.0688622754491018,
+      "p_b_given_a": 0.3026315789473684,
+      "p_a_given_b": 0.08185053380782918
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "blvr",
+      "co_count": 30,
+      "count_a": 1419,
+      "count_b": 401,
+      "jaccard": 0.017585931254996003,
+      "p_b_given_a": 0.02217741935483871,
+      "p_a_given_b": 0.07829181494661921
+    },
+    {
+      "a": "navigational_bronchoscopy",
+      "b": "blvr",
+      "co_count": 30,
+      "count_a": 2450,
+      "count_b": 401,
+      "jaccard": 0.011144883485309016,
+      "p_b_given_a": 0.01282798833819242,
+      "p_a_given_b": 0.07829181494661921
+    },
+    {
+      "a": "transbronchial_cryobiopsy",
+      "b": "blvr",
+      "co_count": 30,
+      "count_a": 486,
+      "count_b": 401,
+      "jaccard": 0.03666666666666667,
+      "p_b_given_a": 0.06451612903225806,
+      "p_a_given_b": 0.07829181494661921
+    },
+    {
+      "a": "linear_ebus",
+      "b": "cryotherapy",
+      "co_count": 30,
+      "count_a": 2097,
+      "count_b": 235,
+      "jaccard": 0.012987012987012988,
+      "p_b_given_a": 0.014266304347826086,
+      "p_a_given_b": 0.12650602409638553
+    },
+    {
+      "a": "linear_ebus",
+      "b": "rigid_bronchoscopy",
+      "co_count": 30,
+      "count_a": 2097,
+      "count_b": 1078,
+      "jaccard": 0.009519492293744334,
+      "p_b_given_a": 0.014266304347826086,
+      "p_a_given_b": 0.02781456953642384
+    },
+    {
+      "a": "foreign_body_removal",
+      "b": "cryotherapy",
+      "co_count": 30,
+      "count_a": 231,
+      "count_b": 235,
+      "jaccard": 0.06818181818181818,
+      "p_b_given_a": 0.12883435582822086,
+      "p_a_given_b": 0.12650602409638553
+    },
+    {
+      "a": "chest_tube",
+      "b": "pleurodesis",
+      "co_count": 30,
+      "count_a": 417,
+      "count_b": 478,
+      "jaccard": 0.03471074380165289,
+      "p_b_given_a": 0.07216494845360824,
+      "p_a_given_b": 0.0626865671641791
+    },
+    {
+      "a": "bronchial_wash",
+      "b": "therapeutic_aspiration",
+      "co_count": 30,
+      "count_a": 111,
+      "count_b": 453,
+      "jaccard": 0.05390835579514825,
+      "p_b_given_a": 0.2631578947368421,
+      "p_a_given_b": 0.06349206349206349
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "cryotherapy",
+      "co_count": 30,
+      "count_a": 411,
+      "count_b": 235,
+      "jaccard": 0.0468384074941452,
+      "p_b_given_a": 0.0711743772241993,
+      "p_a_given_b": 0.12048192771084337
+    },
+    {
+      "a": "peripheral_ablation",
+      "b": "pleurodesis",
+      "co_count": 30,
+      "count_a": 503,
+      "count_b": 478,
+      "jaccard": 0.02857142857142857,
+      "p_b_given_a": 0.054441260744985676,
+      "p_a_given_b": 0.056716417910447764
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "navigational_bronchoscopy",
+      "co_count": 29,
+      "count_a": 411,
+      "count_b": 2450,
+      "jaccard": 0.010121457489878543,
+      "p_b_given_a": 0.0711743772241993,
+      "p_a_given_b": 0.011661807580174927
+    },
+    {
+      "a": "blvr",
+      "b": "chest_tube",
+      "co_count": 29,
+      "count_a": 401,
+      "count_b": 417,
+      "jaccard": 0.034358047016274866,
+      "p_b_given_a": 0.06761565836298933,
+      "p_a_given_b": 0.06529209621993128
+    },
+    {
+      "a": "bronchial_wash",
+      "b": "rigid_bronchoscopy",
+      "co_count": 29,
+      "count_a": 111,
+      "count_b": 1078,
+      "jaccard": 0.02214022140221402,
+      "p_b_given_a": 0.23684210526315788,
+      "p_a_given_b": 0.02384105960264901
+    },
+    {
+      "a": "bal",
+      "b": "cryotherapy",
+      "co_count": 28,
+      "count_a": 733,
+      "count_b": 235,
+      "jaccard": 0.0256797583081571,
+      "p_b_given_a": 0.03313840155945419,
+      "p_a_given_b": 0.10240963855421686
+    },
+    {
+      "a": "bal",
+      "b": "tumor_debulking_non_thermal",
+      "co_count": 28,
+      "count_a": 733,
+      "count_b": 405,
+      "jaccard": 0.02053915275994865,
+      "p_b_given_a": 0.031189083820662766,
+      "p_a_given_b": 0.05673758865248227
+    },
+    {
+      "a": "transbronchial_cryobiopsy",
+      "b": "chest_tube",
+      "co_count": 26,
+      "count_a": 486,
+      "count_b": 417,
+      "jaccard": 0.03776683087027915,
+      "p_b_given_a": 0.06744868035190615,
+      "p_a_given_b": 0.07903780068728522
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "chest_tube",
+      "co_count": 26,
+      "count_a": 1419,
+      "count_b": 417,
+      "jaccard": 0.01664025356576862,
+      "p_b_given_a": 0.021169354838709676,
+      "p_a_given_b": 0.07216494845360824
+    },
+    {
+      "a": "bronchial_wash",
+      "b": "blvr",
+      "co_count": 26,
+      "count_a": 111,
+      "count_b": 401,
+      "jaccard": 0.05934718100890208,
+      "p_b_given_a": 0.2631578947368421,
+      "p_a_given_b": 0.0711743772241993
+    },
+    {
+      "a": "brushings",
+      "b": "peripheral_ablation",
+      "co_count": 25,
+      "count_a": 1553,
+      "count_b": 503,
+      "jaccard": 0.01485148514851485,
+      "p_b_given_a": 0.019337016574585635,
+      "p_a_given_b": 0.06017191977077364
+    },
+    {
+      "a": "thermal_ablation",
+      "b": "ipc",
+      "co_count": 22,
+      "count_a": 677,
+      "count_b": 286,
+      "jaccard": 0.021963824289405683,
+      "p_b_given_a": 0.030575539568345324,
+      "p_a_given_b": 0.07234042553191489
+    },
+    {
+      "a": "foreign_body_removal",
+      "b": "airway_dilation",
+      "co_count": 21,
+      "count_a": 231,
+      "count_b": 456,
+      "jaccard": 0.031982942430703626,
+      "p_b_given_a": 0.09202453987730061,
+      "p_a_given_b": 0.04672897196261682
+    },
+    {
+      "a": "tumor_debulking_non_thermal",
+      "b": "chest_tube",
+      "co_count": 21,
+      "count_a": 405,
+      "count_b": 417,
+      "jaccard": 0.026881720430107527,
+      "p_b_given_a": 0.05319148936170213,
+      "p_a_given_b": 0.05154639175257732
+    },
+    {
+      "a": "rigid_bronchoscopy",
+      "b": "chest_tube",
+      "co_count": 21,
+      "count_a": 1078,
+      "count_b": 417,
+      "jaccard": 0.014548981571290009,
+      "p_b_given_a": 0.019867549668874173,
+      "p_a_given_b": 0.05154639175257732
+    },
+    {
+      "a": "radial_ebus",
+      "b": "airway_stent",
+      "co_count": 20,
+      "count_a": 2484,
+      "count_b": 725,
+      "jaccard": 0.007640449438202248,
+      "p_b_given_a": 0.0097757331799885,
+      "p_a_given_b": 0.033797216699801194
+    },
+    {
+      "a": "linear_ebus",
+      "b": "airway_stent",
+      "co_count": 20,
+      "count_a": 2097,
+      "count_b": 725,
+      "jaccard": 0.007653061224489796,
+      "p_b_given_a": 0.010190217391304348,
+      "p_a_given_b": 0.02982107355864811
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "ipc",
+      "co_count": 20,
+      "count_a": 7429,
+      "count_b": 336,
+      "jaccard": 0.002579694121982679,
+      "p_b_given_a": 0.002689204763734153,
+      "p_a_given_b": 0.059574468085106386
+    },
+    {
+      "a": "bronchial_wash",
+      "b": "thermal_ablation",
+      "co_count": 20,
+      "count_a": 111,
+      "count_b": 796,
+      "jaccard": 0.022653721682847898,
+      "p_b_given_a": 0.18421052631578946,
+      "p_a_given_b": 0.025179856115107913
+    },
+    {
+      "a": "bronchial_wash",
+      "b": "tumor_debulking_non_thermal",
+      "co_count": 20,
+      "count_a": 111,
+      "count_b": 405,
+      "jaccard": 0.040697674418604654,
+      "p_b_given_a": 0.18421052631578946,
+      "p_a_given_b": 0.04964539007092199
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "foreign_body_removal",
+      "co_count": 20,
+      "count_a": 2522,
+      "count_b": 231,
+      "jaccard": 0.007333682556312206,
+      "p_b_given_a": 0.007954545454545454,
+      "p_a_given_b": 0.08588957055214724
+    },
+    {
+      "a": "airway_dilation",
+      "b": "chest_tube",
+      "co_count": 20,
+      "count_a": 456,
+      "count_b": 417,
+      "jaccard": 0.023411371237458192,
+      "p_b_given_a": 0.04361370716510903,
+      "p_a_given_b": 0.048109965635738834
+    },
+    {
+      "a": "rigid_bronchoscopy",
+      "b": "ipc",
+      "co_count": 20,
+      "count_a": 1078,
+      "count_b": 336,
+      "jaccard": 0.014344262295081968,
+      "p_b_given_a": 0.018543046357615896,
+      "p_a_given_b": 0.059574468085106386
+    },
+    {
+      "a": "radial_ebus",
+      "b": "thermal_ablation",
+      "co_count": 20,
+      "count_a": 2484,
+      "count_b": 796,
+      "jaccard": 0.0056967572304995615,
+      "p_b_given_a": 0.007475560667050029,
+      "p_a_given_b": 0.023381294964028777
+    },
+    {
+      "a": "peripheral_ablation",
+      "b": "medical_thoracoscopy",
+      "co_count": 20,
+      "count_a": 503,
+      "count_b": 738,
+      "jaccard": 0.01405152224824356,
+      "p_b_given_a": 0.034383954154727794,
+      "p_a_given_b": 0.02321083172147002
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "rigid_bronchoscopy",
+      "co_count": 20,
+      "count_a": 2522,
+      "count_b": 1078,
+      "jaccard": 0.003591380686352753,
+      "p_b_given_a": 0.005113636363636364,
+      "p_a_given_b": 0.011920529801324504
+    },
+    {
+      "a": "transbronchial_cryobiopsy",
+      "b": "rigid_bronchoscopy",
+      "co_count": 20,
+      "count_a": 486,
+      "count_b": 1078,
+      "jaccard": 0.00827966881324747,
+      "p_b_given_a": 0.026392961876832845,
+      "p_a_given_b": 0.011920529801324504
+    },
+    {
+      "a": "transbronchial_cryobiopsy",
+      "b": "therapeutic_aspiration",
+      "co_count": 19,
+      "count_a": 486,
+      "count_b": 453,
+      "jaccard": 0.0234009360374415,
+      "p_b_given_a": 0.04398826979472141,
+      "p_a_given_b": 0.047619047619047616
+    },
+    {
+      "a": "rigid_bronchoscopy",
+      "b": "percutaneous_tracheostomy",
+      "co_count": 19,
+      "count_a": 1078,
+      "count_b": 125,
+      "jaccard": 0.018137847642079808,
+      "p_b_given_a": 0.019867549668874173,
+      "p_a_given_b": 0.1724137931034483
+    },
+    {
+      "a": "linear_ebus",
+      "b": "tumor_debulking_non_thermal",
+      "co_count": 19,
+      "count_a": 2097,
+      "count_b": 405,
+      "jaccard": 0.008045977011494253,
+      "p_b_given_a": 0.009510869565217392,
+      "p_a_given_b": 0.04964539007092199
+    },
+    {
+      "a": "peripheral_ablation",
+      "b": "rigid_bronchoscopy",
+      "co_count": 19,
+      "count_a": 503,
+      "count_b": 1078,
+      "jaccard": 0.01098901098901099,
+      "p_b_given_a": 0.034383954154727794,
+      "p_a_given_b": 0.015894039735099338
+    },
+    {
+      "a": "therapeutic_aspiration",
+      "b": "foreign_body_removal",
+      "co_count": 19,
+      "count_a": 453,
+      "count_b": 231,
+      "jaccard": 0.021367521367521368,
+      "p_b_given_a": 0.031746031746031744,
+      "p_a_given_b": 0.06134969325153374
+    },
+    {
+      "a": "bronchial_wash",
+      "b": "foreign_body_removal",
+      "co_count": 19,
+      "count_a": 111,
+      "count_b": 231,
+      "jaccard": 0.0391304347826087,
+      "p_b_given_a": 0.11842105263157894,
+      "p_a_given_b": 0.05521472392638037
+    },
+    {
+      "a": "bronchial_wash",
+      "b": "airway_stent",
+      "co_count": 19,
+      "count_a": 111,
+      "count_b": 725,
+      "jaccard": 0.015789473684210527,
+      "p_b_given_a": 0.11842105263157894,
+      "p_a_given_b": 0.017892644135188866
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "airway_dilation",
+      "co_count": 18,
+      "count_a": 1419,
+      "count_b": 456,
+      "jaccard": 0.01,
+      "p_b_given_a": 0.01310483870967742,
+      "p_a_given_b": 0.040498442367601244
+    },
+    {
+      "a": "navigational_bronchoscopy",
+      "b": "airway_dilation",
+      "co_count": 18,
+      "count_a": 2450,
+      "count_b": 456,
+      "jaccard": 0.006426099851705388,
+      "p_b_given_a": 0.007580174927113703,
+      "p_a_given_b": 0.040498442367601244
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "airway_dilation",
+      "co_count": 18,
+      "count_a": 2522,
+      "count_b": 456,
+      "jaccard": 0.006286266924564797,
+      "p_b_given_a": 0.007386363636363636,
+      "p_a_given_b": 0.040498442367601244
+    },
+    {
+      "a": "airway_dilation",
+      "b": "blvr",
+      "co_count": 18,
+      "count_a": 456,
+      "count_b": 401,
+      "jaccard": 0.022071307300509338,
+      "p_b_given_a": 0.040498442367601244,
+      "p_a_given_b": 0.046263345195729534
+    },
+    {
+      "a": "therapeutic_aspiration",
+      "b": "peripheral_ablation",
+      "co_count": 18,
+      "count_a": 453,
+      "count_b": 503,
+      "jaccard": 0.018404907975460124,
+      "p_b_given_a": 0.0380952380952381,
+      "p_a_given_b": 0.034383954154727794
+    },
+    {
+      "a": "transbronchial_cryobiopsy",
+      "b": "airway_stent",
+      "co_count": 18,
+      "count_a": 486,
+      "count_b": 725,
+      "jaccard": 0.013205282112845138,
+      "p_b_given_a": 0.03225806451612903,
+      "p_a_given_b": 0.02186878727634195
+    },
+    {
+      "a": "linear_ebus",
+      "b": "peripheral_ablation",
+      "co_count": 16,
+      "count_a": 2097,
+      "count_b": 503,
+      "jaccard": 0.0060773480662983425,
+      "p_b_given_a": 0.007472826086956522,
+      "p_a_given_b": 0.03151862464183381
+    },
+    {
+      "a": "airway_stent",
+      "b": "ipc",
+      "co_count": 13,
+      "count_a": 615,
+      "count_b": 286,
+      "jaccard": 0.013736263736263736,
+      "p_b_given_a": 0.019880715705765408,
+      "p_a_given_b": 0.0425531914893617
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "thoracentesis",
+      "co_count": 11,
+      "count_a": 6334,
+      "count_b": 216,
+      "jaccard": 0.0018608113137327876,
+      "p_b_given_a": 0.001920860545524395,
+      "p_a_given_b": 0.056179775280898875
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "thoracentesis",
+      "co_count": 11,
+      "count_a": 1207,
+      "count_b": 216,
+      "jaccard": 0.008620689655172414,
+      "p_b_given_a": 0.010080645161290322,
+      "p_a_given_b": 0.056179775280898875
+    },
+    {
+      "a": "airway_dilation",
+      "b": "ipc",
+      "co_count": 11,
+      "count_a": 389,
+      "count_b": 286,
+      "jaccard": 0.014598540145985401,
+      "p_b_given_a": 0.024922118380062305,
+      "p_a_given_b": 0.03404255319148936
+    },
+    {
+      "a": "chest_tube",
+      "b": "fibrinolytic_therapy",
+      "co_count": 11,
+      "count_a": 417,
+      "count_b": 129,
+      "jaccard": 0.021447721179624665,
+      "p_b_given_a": 0.027491408934707903,
+      "p_a_given_b": 0.08888888888888889
+    },
+    {
+      "a": "bronchial_wash",
+      "b": "airway_dilation",
+      "co_count": 11,
+      "count_a": 111,
+      "count_b": 456,
+      "jaccard": 0.017948717948717947,
+      "p_b_given_a": 0.09210526315789473,
+      "p_a_given_b": 0.021806853582554516
+    },
+    {
+      "a": "chest_tube",
+      "b": "medical_thoracoscopy",
+      "co_count": 11,
+      "count_a": 417,
+      "count_b": 738,
+      "jaccard": 0.008739076154806492,
+      "p_b_given_a": 0.024054982817869417,
+      "p_a_given_b": 0.013539651837524178
+    },
+    {
+      "a": "bronchial_wash",
+      "b": "cryotherapy",
+      "co_count": 10,
+      "count_a": 93,
+      "count_b": 200,
+      "jaccard": 0.03862660944206009,
+      "p_b_given_a": 0.11842105263157894,
+      "p_a_given_b": 0.05421686746987952
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "airway_stent",
+      "co_count": 10,
+      "count_a": 1207,
+      "count_b": 615,
+      "jaccard": 0.006056527590847914,
+      "p_b_given_a": 0.009072580645161291,
+      "p_a_given_b": 0.017892644135188866
+    },
+    {
+      "a": "tbna_conventional",
+      "b": "medical_thoracoscopy",
+      "co_count": 10,
+      "count_a": 1207,
+      "count_b": 627,
+      "jaccard": 0.006,
+      "p_b_given_a": 0.009072580645161291,
+      "p_a_given_b": 0.017408123791102514
+    },
+    {
+      "a": "navigational_bronchoscopy",
+      "b": "airway_stent",
+      "co_count": 10,
+      "count_a": 2083,
+      "count_b": 615,
+      "jaccard": 0.004074241738343142,
+      "p_b_given_a": 0.0052478134110787176,
+      "p_a_given_b": 0.017892644135188866
+    },
+    {
+      "a": "bal",
+      "b": "blvr",
+      "co_count": 10,
+      "count_a": 733,
+      "count_b": 401,
+      "jaccard": 0.010178117048346057,
+      "p_b_given_a": 0.015594541910331383,
+      "p_a_given_b": 0.028469750889679714
+    },
+    {
+      "a": "bal",
+      "b": "foreign_body_removal",
+      "co_count": 10,
+      "count_a": 733,
+      "count_b": 231,
+      "jaccard": 0.01046337817638266,
+      "p_b_given_a": 0.01364522417153996,
+      "p_a_given_b": 0.04294478527607362
+    },
+    {
+      "a": "endobronchial_biopsy",
+      "b": "chest_tube",
+      "co_count": 10,
+      "count_a": 411,
+      "count_b": 417,
+      "jaccard": 0.012389380530973451,
+      "p_b_given_a": 0.02491103202846975,
+      "p_a_given_b": 0.024054982817869417
+    },
+    {
+      "a": "blvr",
+      "b": "peripheral_ablation",
+      "co_count": 10,
+      "count_a": 401,
+      "count_b": 503,
+      "jaccard": 0.009615384615384616,
+      "p_b_given_a": 0.021352313167259787,
+      "p_a_given_b": 0.017191977077363897
+    },
+    {
+      "a": "thoracentesis",
+      "b": "medical_thoracoscopy",
+      "co_count": 10,
+      "count_a": 254,
+      "count_b": 738,
+      "jaccard": 0.008708272859216255,
+      "p_b_given_a": 0.033707865168539325,
+      "p_a_given_b": 0.01160541586073501
+    },
+    {
+      "a": "brushings",
+      "b": "blvr",
+      "co_count": 10,
+      "count_a": 1553,
+      "count_b": 401,
+      "jaccard": 0.003671071953010279,
+      "p_b_given_a": 0.004604051565377533,
+      "p_a_given_b": 0.017793594306049824
+    },
+    {
+      "a": "foreign_body_removal",
+      "b": "tumor_debulking_non_thermal",
+      "co_count": 10,
+      "count_a": 231,
+      "count_b": 405,
+      "jaccard": 0.011363636363636364,
+      "p_b_given_a": 0.03067484662576687,
+      "p_a_given_b": 0.01773049645390071
+    },
+    {
+      "a": "linear_ebus",
+      "b": "chest_tube",
+      "co_count": 9,
+      "count_a": 2097,
+      "count_b": 417,
+      "jaccard": 0.003986332574031891,
+      "p_b_given_a": 0.004755434782608696,
+      "p_a_given_b": 0.024054982817869417
+    },
+    {
+      "a": "bal",
+      "b": "peripheral_ablation",
+      "co_count": 9,
+      "count_a": 733,
+      "count_b": 503,
+      "jaccard": 0.007009345794392523,
+      "p_b_given_a": 0.011695906432748537,
+      "p_a_given_b": 0.017191977077363897
+    },
+    {
+      "a": "airway_stent",
+      "b": "peripheral_ablation",
+      "co_count": 9,
+      "count_a": 725,
+      "count_b": 503,
+      "jaccard": 0.0070921985815602835,
+      "p_b_given_a": 0.011928429423459244,
+      "p_a_given_b": 0.017191977077363897
+    },
+    {
+      "a": "thermal_ablation",
+      "b": "peripheral_ablation",
+      "co_count": 9,
+      "count_a": 796,
+      "count_b": 503,
+      "jaccard": 0.006674082313681869,
+      "p_b_given_a": 0.01079136690647482,
+      "p_a_given_b": 0.017191977077363897
+    },
+    {
+      "a": "diagnostic_bronchoscopy",
+      "b": "percutaneous_tracheostomy",
+      "co_count": 8,
+      "count_a": 5206,
+      "count_b": 87,
+      "jaccard": 0.0015137180700094607,
+      "p_b_given_a": 0.001536688436419516,
+      "p_a_given_b": 0.09195402298850575
+    },
+    {
+      "a": "cryotherapy",
+      "b": "peripheral_ablation",
+      "co_count": 7,
+      "count_a": 166,
+      "count_b": 349,
+      "jaccard": 0.013779527559055118,
+      "p_b_given_a": 0.04216867469879518,
+      "p_a_given_b": 0.02005730659025788
+    },
+    {
+      "a": "radial_ebus",
+      "b": "cryotherapy",
+      "co_count": 5,
+      "count_a": 1739,
+      "count_b": 166,
+      "jaccard": 0.002631578947368421,
+      "p_b_given_a": 0.002875215641173088,
+      "p_a_given_b": 0.030120481927710843
+    },
+    {
+      "a": "navigational_bronchoscopy",
+      "b": "cryotherapy",
+      "co_count": 5,
+      "count_a": 1715,
+      "count_b": 166,
+      "jaccard": 0.0026652452025586353,
+      "p_b_given_a": 0.0029154518950437317,
+      "p_a_given_b": 0.030120481927710843
+    },
+    {
+      "a": "transbronchial_biopsy",
+      "b": "tumor_debulking_non_thermal",
+      "co_count": 2,
+      "count_a": 382,
+      "count_b": 61,
+      "jaccard": 0.0045351473922902496,
+      "p_b_given_a": 0.005235602094240838,
+      "p_a_given_b": 0.03278688524590164
+    }
+  ],
+  "constraint_counts": {
+    "rigid_without_debulking": 673
+  },
+  "constraint_examples": {
+    "rigid_without_debulking": [
+      {
+        "encounter_id": "2bc0790f0812b6f0",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 65
+      },
+      {
+        "encounter_id": "cf0a781331b5ecd7",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 67
+      },
+      {
+        "encounter_id": "6d2759fa605085d8",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 68
+      },
+      {
+        "encounter_id": "b21fd751533e543a",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 69
+      },
+      {
+        "encounter_id": "20de5aadbfdf2699",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 70
+      },
+      {
+        "encounter_id": "bbf82e18f25dcba4",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 71
+      },
+      {
+        "encounter_id": "b9cb83f6b57dd5e1",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 788
+      },
+      {
+        "encounter_id": "a271291dce2b85aa",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 789
+      },
+      {
+        "encounter_id": "343dcced6a51bdd4",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 790
+      },
+      {
+        "encounter_id": "47a9b481f16700d7",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 791
+      },
+      {
+        "encounter_id": "279184157b045e9a",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 792
+      },
+      {
+        "encounter_id": "392f705495e19fea",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 793
+      },
+      {
+        "encounter_id": "a8b6e63065da4ebb",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 794
+      },
+      {
+        "encounter_id": "9f933739ee360310",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 795
+      },
+      {
+        "encounter_id": "0f31f2b39c3d7ca6",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 796
+      },
+      {
+        "encounter_id": "eb97b93312487f62",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 1070
+      },
+      {
+        "encounter_id": "f4583fd17bed6997",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 1074
+      },
+      {
+        "encounter_id": "f91596bed767d925",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 1672
+      },
+      {
+        "encounter_id": "c1676df2eeaa7a06",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 1673
+      },
+      {
+        "encounter_id": "7a28c285e79e0f72",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 1674
+      },
+      {
+        "encounter_id": "20eca70fec699901",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 1675
+      },
+      {
+        "encounter_id": "e2d51d14aacaf8c4",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 1676
+      },
+      {
+        "encounter_id": "b4cab5a1cea276e0",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 1677
+      },
+      {
+        "encounter_id": "f0549fb36fb347ee",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 1678
+      },
+      {
+        "encounter_id": "efa2b70c917fc726",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 1823
+      },
+      {
+        "encounter_id": "f733a3e8d197dcfa",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2462
+      },
+      {
+        "encounter_id": "0b10f2a08a0821c6",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2463
+      },
+      {
+        "encounter_id": "be71a128a0c6d8d3",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2464
+      },
+      {
+        "encounter_id": "422b29f913758404",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2465
+      },
+      {
+        "encounter_id": "7df71c818131fd1b",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2466
+      },
+      {
+        "encounter_id": "f1e2f352bd2ed9c0",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2467
+      },
+      {
+        "encounter_id": "0d132b3712dd6553",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2468
+      },
+      {
+        "encounter_id": "271625eaf3d444ae",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2469
+      },
+      {
+        "encounter_id": "883463f2c4b32fc4",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2470
+      },
+      {
+        "encounter_id": "d4dfc5d3d8e4d23c",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2471
+      },
+      {
+        "encounter_id": "6eafa8e04a430d94",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2472
+      },
+      {
+        "encounter_id": "bda2a5b347c1dbb3",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2750
+      },
+      {
+        "encounter_id": "9f107b5d3994450b",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2751
+      },
+      {
+        "encounter_id": "442e973c9a0ca56d",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2752
+      },
+      {
+        "encounter_id": "67868fef00c4744e",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2753
+      },
+      {
+        "encounter_id": "ff04936615010f50",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2773
+      },
+      {
+        "encounter_id": "fd6a4d9cba111e6f",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2774
+      },
+      {
+        "encounter_id": "873c9ea17e19129e",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2775
+      },
+      {
+        "encounter_id": "b940ebf5939e0fc3",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2776
+      },
+      {
+        "encounter_id": "f5cf0e216c0be45f",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2777
+      },
+      {
+        "encounter_id": "90c54cf1fade50cd",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2778
+      },
+      {
+        "encounter_id": "b238538637095017",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2797
+      },
+      {
+        "encounter_id": "163b367b83e0653a",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2798
+      },
+      {
+        "encounter_id": "33e95f35585c11ab",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2799
+      },
+      {
+        "encounter_id": "670c9c881cf45c58",
+        "source": "data/ml_training/registry_train.csv",
+        "row_index": 2800
+      }
+    ]
+  }
+}
